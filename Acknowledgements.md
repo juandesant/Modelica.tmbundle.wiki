@@ -3,3 +3,5 @@ This bundle is based on the [Modelica SublimeText package](https://github.com/Bo
 The conversion instructions where adapted from:
 
 https://discuss.atom.io/t/convert-sublime-grammar-to-atom-grammar/14843/2
+
+where the textmate-to-sublime-converter is used as an intermediate step for creating an Atom version.
