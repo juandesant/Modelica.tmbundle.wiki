@@ -49,3 +49,20 @@ Assuming you will be working in your `~/GitHub` folder (change accordingly):
 1. Rename your new bundle, and move it to your `GitHub` directory:
     `mv Sublime\ Text ~/GitHub/Modelica.tmbundle`
 
+
+### Posting the TextMate bundle in GitHub
+
+Assuming you now have a TextMate bundle in `~/GitHub/Modelica.tmbundle`, you can follow these steps:
+
+1. Create a git repository in the bundle:
+
+    `cd ~/GitHub/Modelica.tmbundle`
+    `git init`
+
+1. Add all files to the repository:
+    `git add .`
+
+1. Do the first commit of the repository:
+    `git commit -m 'Initial commit from conversion'`
+
+1. In order to publish it to GitHub.com, the easiest way is to use [GitHub Desktop](https://desktop.github.com), open the repository in it (on the Mac, you can use `open -a GitHub\ Desktop ~/GitHub/Modelica.tmbundle`), and click "Publish".
