@@ -22,3 +22,30 @@ In order to remove Ant, you just need to remove the two previous lines from your
 
 [ant]: http://ant.apache.org/bindownload.cgi
 [currentant]: https://ant.apache.org/bindownload.cgi#Current%20Release%20of%20Ant
+
+### Getting the TextMate to SublimeText/SublimeText to TextMate converters
+
+Assuming you will be working in your `~/GitHub` folder (change accordingly):
+
+1. Get a copy of the TextMate-to-Sublime-Converter scripts:
+    `cd ~/GitHub`
+    `git clone https://github.com/srbs/textmate-to-sublime-converter`
+
+1. Delete the directory `Sublime Text` from the examples directory (we want to replace the example with the Sublime Text bundle that we want to convert):
+    `rm -r textmate-to-sublime-converter/examples/subl2tm/Sublime\ Text/
+
+1. Get a copy of the Sublime syntax package that you want to convert; our package of interest is:
+    `git clone https://github.com/BorisChumichev/modelicaSublimeTextPackage`
+
+1. Copy the Sublime syntax package to the `Sublime Text` directory that we erased:
+    `cp -r modelicaSublimeTextPackage/ textmate-to-sublime-converter/examples/subl2tm/Sublime\ Text/`
+
+1. Change to that directory:
+    `cd textmate-to-sublime-converter/examples/subl2tm/`
+
+1. We can now use ant to perform the relevant conversion:
+    `ant -f build.xml`
+
+1. Rename your new bundle, and move it to your `GitHub` directory:
+    `mv Sublime\ Text ~/GitHub/Modelica.tmbundle`
+
