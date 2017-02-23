@@ -1,0 +1,1 @@
+This bundle is based on the [Modelica SublimeText package](https://github.com/BorisChumichev/modelicaSublimeTextPackage) by [Boris Chumichev](https://github.com/BorisChumichev/). It was created using the [`subl2tm` Ant script](https://github.com/srbs/textmate-to-sublime-converter) by GitHub user [srbs](https://github.com/srbs).
