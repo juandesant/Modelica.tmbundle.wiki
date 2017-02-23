@@ -1,1 +1,1 @@
-WIP
+As indicated in the [acknowledgements](wiki/Acknowledgements), 
